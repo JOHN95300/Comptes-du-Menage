@@ -1,4 +1,0 @@
-V1.7 : préparation de la réinitialisation manuelle.
-Installation : exécuter preparation_v17.sql uniquement, puis publier index.html, app.js, sw.js.
-NE PAS exécuter reinitialisation_MANUELLE.sql pendant l'installation.
-Ce second script est réservé à une intervention ultérieure : sauvegarde chiffrée, files d'attente vides, déconnexion de tous les appareils et contrôle des données fictives. Les modèles récurrents et clôtures seront retirés ; les références et comptes utilisateurs conservés. Une archive privée est créée dans Supabase. Elle n'est pas une sauvegarde externe. Les anciens appareils avec des écritures en attente pourraient réintroduire des données : ne pas procéder sans contrôle préalable. La restauration intégrale, le chiffrement local et le logo ne sont pas inclus.
